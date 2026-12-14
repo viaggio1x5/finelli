@@ -1613,18 +1613,25 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
         <p class="phase-subtitle">Spending time where audio professionals actually work:<br> live venues and recording studios.</p>
 
         <div class="content-body">
-          <p>The X32 lives in two worlds: the chaos of a live show and the precision of a studio. I started by <strong>observing engineers in both</strong>, watching where they hesitated and what workarounds they'd invented.</p>
-          <p>I backed that up with interviews and a review of existing feedback logs, reading the console's "history of frustration" as a design brief.</p>
+          <p>The X32 lives in two worlds: the chaos of a live show and the precision of a studio. I started by <strong>observing engineers in both settings,</strong> noting where they hesitated and what workarounds they had developed.</p>
+          <p>I backed that up with interviews, screen recordings, and timed sessions to identify <strong>baseline KPIs and measure what mattered</strong>. For example:
+          <ul>
+          <li>How long does it take to equalize a channel?</li> 
+          <li>How many adjustments are required?</li> 
+          <li>Where users experience most frustration or confusion, and why?</li>
+          </ul>
+          <p><br>
+             This approach helped me collect data on <strong>task completion times, success and error rates, existing friction points, and desired outcomes</strong>.
         </div>
 
         <div class="two-col">
           <div class="card">
             <div class="card-title">Field Research</div>
-            <p>On-site at live venues and studios, watching engineers work the console under real time pressure.</p>
+            <p>On-site at live venues (Lido Berlin, Bi-Nuu) and studios (Funkhaus Berlin), watching engineers work the console under real time pressure.</p>
           </div>
           <div class="card">
-            <div class="card-title">Feedback Analysis</div>
-            <p>Reviewed interaction logs and user feedback, mapping failure patterns against console sections.</p>
+            <div class="card-title">Interaction Analysis</div>
+            <p>Reviewed users logs and feedback, mapping failure patterns against console sections.</p>
           </div>
         </div>
 
@@ -1639,10 +1646,7 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
           <p>EQ adjustment was the most friction-heavy task on the console: precise tweaks made with tiny knobs, often in the dark, mid-performance. The hardware was getting in the way of the music.</p>
         </div>
 
-        <div class="img-placeholder zoomable ratio-16-9" onclick="openLightbox('images/x32/x32_empathize.avif', 'X32 empathize phase — live sound engineer core job statement')">
-          <img src="images/x32/x32_empathize.avif" alt="X32 empathize phase — live sound engineer core job statement" loading="lazy">
-        </div>
-        <p style="font-size:14px; color:var(--muted); max-width:720px; margin:-24px auto 32px; text-align:center;">Live Sound Engineer Core Job Statement</p>
+       
         <div class="artifacts">
           <div class="artifacts-label">→ Artifacts</div>
           <div class="artifact-tags">
@@ -1650,6 +1654,7 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
             <span class="tag blue">User Interview Summaries</span>
             <span class="tag blue">Interaction Log Analysis</span>
             <span class="tag blue">Friction Map by Console Section</span>
+            <span class="tag blue">Initial KPI Scorecard</span>
           </div>
         </div>
       </div>
@@ -1663,8 +1668,14 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
         <p class="phase-subtitle">Translating research into a focused design goal, and understanding who we were really designing for.</p>
 
         <div class="content-body">
-          <p>The research surfaced a tension, infact experienced engineers had <strong>muscle memory</strong> tied to physical controls, while newer users found the interface dense. Any touch solution had to serve both.</p>
-          <p>Two pain points stood out: EQ adjustment under pressure, and navigating between channels quickly. Both pointed to the same need - <strong>faster access to the right control at the right moment</strong>.</p>
+          <p>The field research revealed that our target audience was split into two segments: senior, experienced engineers with strong muscle memory built around physical controls, and newer users who found the interface dense and almost intimidating. Despite their different levels of familiarity, they shared the same pain points:
+          <ul>
+          <li>Adjusting EQ under time pressure</li>
+          <li>Moving quickly between channels</li>
+          </ul>
+          <br>
+          <P>
+          In their own words, both groups wanted <strong>faster access to the right control at the right moment</strong>.
         </div>
 
         <div class="two-col">
@@ -1679,9 +1690,22 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
         </div>
 
         <div class="big-quote">
-          "Create an intuitive and efficient touch-based interface that simplifies parameter adjustments and reduces cognitive load during high-stakes audio work."
-          <cite>Design goal · Behringer X32 Touchscreen Project</cite>
+          "Create an intuitive and efficient touch-based UI that simplifies parameter adjustments and reduces cognitive load during live audio work"
+          <cite>Initial Design Goal</cite>
         </div>
+        <div class="content-body">
+          <p>As I was leading Product Design as an “extra” embedded in the client’s existing product team, I needed to align everyone around the same product direction. One way to do this was to visualize the target audience using a Core Job Statement and a set of Jobs to Be Done. This method helped us define:
+            <ul>
+              <li>The user problems we were trying to solve (functional jobs)</li>
+                <li>The intangible benefits users sought (emotional jobs)</li>
+                <li>The business’s selling points for the branding and marketing teams (social jobs)</li>
+              </ul>
+          <P>
+        </div>
+         <div class="img-placeholder zoomable ratio-16-9" onclick="openLightbox('images/x32/x32_empathize.avif', 'X32 empathize phase — live sound engineer core job statement')">
+          <img src="images/x32/x32_empathize.avif" alt="X32 empathize phase — live sound engineer core job statement" loading="lazy">
+        </div>
+        <p style="font-size:14px; color:var(--muted); max-width:720px; margin:-24px auto 32px; text-align:center;">Live Sound Engineer Core Job Statement</p>
         <div class="img-placeholder zoomable ratio-16-9" onclick="openLightbox('images/x32/x32_define_jobs.avif', 'X32 define phase — jobs-to-be-done map')">
           <img src="images/x32/x32_define_jobs.avif" alt="X32 define phase — jobs-to-be-done map" loading="lazy">
         </div>
@@ -1706,18 +1730,9 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
         <p class="phase-subtitle">Sketching new interaction models for a physical device with decades of established conventions.</p>
 
         <div class="content-body">
-          <p>Designing an Android app to remote-control existing hardware meant real constraints: a 1024×768 canvas, and years of muscle memory built around six overloaded encoders. I sat down with my Team (Lead Android Engineer, Lead Product Manager, Industrial Designer and Sales Referee) and facilitated the ideation workshop where we visualized and assessed every potential idea. We considered competitors, existing apps and even best practices that shaped the history of digital mixing consoles. Thanks to this session we aligned on translating the physical experience into a <strong>touch alone</strong> aka a long-press-and-drag gesture that slows down for surgical moves.</p>
-          <p>The core idea is a <strong>touch-enabled EQ graph</strong>. Instead of hunting through knob modes, the user drags one of six points — Low Cut, Low, Low Mid, High Mid, High, High Cut — across a live curve (20Hz–20kHz frequency, −15 to +15 gain). One gesture instead of six knobs.</p>
+          <p>Designing an Android app to remote-control existing hardware meant real constraints, so I brought together my team (lead Android engineer, lead product manager, industrial designer, and lab beta tester) and facilitated an ideation workshop to visualize and assess potential ideas. We considered competitors, existing apps, and best practices that have shaped the evolution of digital mixing consoles. The session helped us align on translating the physical experience of turning encoders into a visual metaphor for touch: a long-press-and-drag gesture that slows down for precise adjustments.
+          <p>The core idea is a <strong>touch-enabled EQ graph</strong>. Instead of navigating through knob modes, users drag one of six points—Low Cut, Low, Low Mid, High Mid, High, or High Cut—across a live curve, with a frequency range of 20 Hz–20 kHz and a gain range of −15 to +15. One gesture replaces six knobs.
         </div>
-
-        <ul class="step-list">
-          <li><span class="step-num">→</span><span><strong>Touch EQ graph:</strong> Direct manipulation of frequency and gain via draggable nodes across all six bands, the core of the interface.</span></li>
-          <li><span class="step-num">→</span><span><strong>Precision lock:</strong> A long-press-and-drag gesture stands in for the physical dial the brief called for, so slows touch response for fine adjustments.</span></li>
-          <li><span class="step-num">→</span><span><strong>Tab bar navigation:</strong> A persistent Home / Config / Gate / Dyn / EQ / Sends / Main bar keeps every mode one tap away.</span></li>
-          <li><span class="step-num">→</span><span><strong>Global controls:</strong> Mix blend (0–150%), Solo, Reset, and one unmistakable EQ on/off toggle are always visible, always reachable without hunting.</span></li>
-          <li><span class="step-num">→</span><span><strong>Preset system:</strong> Save and recall custom EQ configurations with a single tap.</span></li>
-          <li><span class="step-num">→</span><span><strong>Visual indicators:</strong> Clear signifiers for the active band, on/off state, and which parameter is locked for precision adjustment.</span></li>
-        </ul>
 
         <div class="callout insight">
           <ion-icon name="bulb"></ion-icon>
@@ -1751,10 +1766,6 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
           <img src="images/x32/x32_wireframe_4.png" alt="X32 hand-drawn wireframe 4 — touch EQ interaction model" width="2462" height="1702" loading="lazy" decoding="async">
         </div>
       </div>
-
-        <div class="content-body">
-          <p>Two requirements shaped every pixel: touch targets sized for a stressed thumb in a dim room, legible from a working distance — and everything <strong>vector-based</strong>, so the component library could be reused across future mobile and desktop apps.</p>
-        </div>
 
         <div class="artifacts">
           <div class="artifacts-label">→ Artifacts</div>
